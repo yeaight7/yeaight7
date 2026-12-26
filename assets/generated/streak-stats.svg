@@ -88,7 +88,7 @@
                 <!-- Longest Streak big number -->
                 <g transform='translate(283.33333333333, 50.5)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#03d8f3' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 1.2s'>
-                        77
+                        85
                     </text>
                 </g>
 
@@ -102,7 +102,7 @@
                 <!-- Longest Streak range -->
                 <g transform='translate(283.33333333333, 116.5)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#8ca3ba' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 1.4s'>
-                        Sep 21 - Dec 6
+                        Sep 13 - Dec 6
                     </text>
                 </g>
             </g>

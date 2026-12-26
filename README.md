@@ -1,5 +1,5 @@
 <!-- PROFILE README v3 // hybrid signal board -->
-<!-- README_REFRESH: 51908187714-1-0ec1bf88ba39b1bba1a6ddae747d82ded1a54c99 -->
+<!-- README_REFRESH: 51966498895-1-c7985be6bb17f5b30b2cb4efdb626eb4c25ec51f -->
 
 <div align="center">
   <img src="./assets/hero.svg" alt="yeaight7 animated profile hero" width="100%" />
